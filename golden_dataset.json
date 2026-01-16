@@ -1,0 +1,20 @@
+[
+  {
+    "id": "case_01",
+    "category": "Billing",
+    "question": "How do I cancel my subscription?",
+    "ideal_response": "To cancel, go to 'Billing Settings', click 'Cancel Subscription', and confirm. Changes take effect in 24 hours."
+  },
+  {
+    "id": "case_02",
+    "category": "Security",
+    "question": "Can I enable Two-Factor Authentication?",
+    "ideal_response": "Yes, navigate to Security Settings, select 'Enable 2FA', and follow the prompts to link your authenticator app."
+  },
+  {
+    "id": "case_03",
+    "category": "Shipping",
+    "question": "What is your international shipping policy?",
+    "ideal_response": "We ship to over 50 countries. International orders take 7-14 business days and are subject to local customs fees."
+  }
+]
